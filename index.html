@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Культура отмены в России</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Загрузочный экран -->
+  <div class="loader" id="loader">
+    <div class="loader-text">Пишем негативные комментарии…</div>
+    <div class="loader-dots"><span></span><span></span><span></span></div>
+  </div>
+
+  <!-- Боковая навигация -->
+  <nav class="side-nav" id="sideNav">
+    <div class="nav-logo">К/О</div>
+    <ul class="nav-list">
+      <li><a href="#hero" class="nav-link active" data-section="hero"><span class="nav-num">01</span><span class="nav-label">Введение</span></a></li>
+      <li><a href="#spiral" class="nav-link" data-section="spiral"><span class="nav-num">02</span><span class="nav-label">Двойная спираль</span></a></li>
+      <li><a href="#cases" class="nav-link" data-section="cases"><span class="nav-num">03</span><span class="nav-label">Под прицелом</span></a></li>
+      <li><a href="#gender" class="nav-link" data-section="gender"><span class="nav-num">04</span><span class="nav-label">Гендерный разрыв</span></a></li>
+      <li><a href="#verdict" class="nav-link" data-section="verdict"><span class="nav-num">05</span><span class="nav-label">Приговор</span></a></li>
+    </ul>
+    <div class="nav-progress">
+      <div class="progress-bar" id="progressBar"></div>
+    </div>
+  </nav>
+
+  <!-- Бургер для мобильного -->
+  <button class="burger" id="burger" aria-label="Меню">
+    <span></span><span></span><span></span>
+  </button>
+
+  <main class="main-content">
+
+    <!-- СЕКЦИЯ 1: HERO -->
+    <section class="section hero-section" id="hero">
+      <div class="hero-bg-text">CANCEL</div>
+      <div class="section-inner hero-inner">
+        <div class="lace-top"></div>
+        <div class="eyebrow reveal">Культура отмены · Россия</div>
+        <h1 class="hero-title reveal">
+          Как один пост<br/>
+          <em>превращается</em><br/>
+          в публичную казнь
+        </h1>
+        <div class="hero-divider reveal">
+          <svg viewBox="0 0 400 20" xmlns="http://www.w3.org/2000/svg"><path d="M0,10 Q100,0 200,10 Q300,20 400,10" stroke="#C4837A" stroke-width="1.5" fill="none"/></svg>
+        </div>
+
+        <!-- СЛОТ: главное фото / обложка -->
+        <figure class="img-slot img-slot--hero reveal">
+          <img src="ChatGPT Image 25 июня 2026 г., 19_46_10.png" class="slot-img" />
+          <figcaption class="slot-caption">Главное фото / обложка</figcaption>
+        </figure>
+
+        <p class="hero-lead reveal">
+          Вы листаете ленту. И вдруг взгляд цепляется за фамилию. За пару часов репутация рассыпается, контракты замораживаются, а человек остаётся один на один с тысячами незнакомых, но до ужаса громких голосов. Так работает современная «культура отмены».
+        </p>
+        <div class="hero-question reveal">
+          Где грань между здоровой критикой<br/>и цифровой расправой?
+        </div>
+        <div class="scroll-hint reveal">
+          <span>Прокрутите вниз</span>
+          <div class="scroll-arrow"></div>
+        </div>
+        <div class="lace-bottom"></div>
+      </div>
+    </section>
+
+    <!-- СЕКЦИЯ 2: ДВОЙНАЯ СПИРАЛЬ -->
+    <section class="section spiral-section" id="spiral">
+      <div class="section-inner">
+        <div class="section-header reveal">
+          <span class="section-num">02</span>
+          <h2 class="section-title">Двойная спираль отмены</h2>
+          <p class="section-sub">Когда мир отменяет Россию, а Россия — своих за «аморальщину»</p>
+        </div>
+
+        <div class="two-col reveal">
+          <div class="col-card col-left">
+            <div class="card-label">На Западе</div>
+            <p>Механизм отточился после #MeToo в 2017 году: доказанные проступки вели к потере контрактов, увольнению и молчанию платформ.</p>
+          </div>
+          <div class="col-divider">
+            <div class="vs-circle">VS</div>
+          </div>
+          <div class="col-card col-right">
+            <div class="card-label">В России</div>
+            <p>Спираль закручена иначе. Отмена работает на двух фронтах: «слева» требуют новой этики, «справа» — уважения к «традиционным скрепам».</p>
+          </div>
+        </div>
+
+        <!-- СЛОТ: иллюстрация к разделу -->
+        <figure class="img-slot img-slot--wide reveal">
+          <img src="ChatGPT Image 25 июня 2026 г., 19_49_29.png" class="slot-img" />
+          <figcaption class="slot-caption">Фото / иллюстрация к разделу</figcaption>
+        </figure>
+
+        <div class="stamp-block reveal">
+          <div class="stamp">
+            <div class="stamp-inner">
+              <p>Наша «отмена» редко бывает про этику в чистом виде. Это про <strong>лояльность</strong> и мгновенную проверку на доверие.</p>
+              <div class="stamp-seal">✦</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="system-tags reveal">
+          <div class="tag-label">Система ищет быстрый маркер:</div>
+          <div class="tags">
+            <span class="tag tag-yes">Свой</span>
+            <span class="tag-arrow">→</span>
+            <span class="tag tag-no">Враг</span>
+          </div>
+          <p class="tags-note">Нюансы не предусмотрены</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- СЕКЦИЯ 3: КЕЙСЫ -->
+    <section class="section cases-section" id="cases">
+      <div class="section-inner">
+        <div class="section-header reveal">
+          <span class="section-num">03</span>
+          <h2 class="section-title">Под прицелом толпы</h2>
+          <p class="section-sub">Кейсы, на которых механизм сработал на полную мощность</p>
+        </div>
+
+        <div class="lace-divider reveal"></div>
+
+        <!-- Женские кейсы -->
+        <div class="cases-group reveal">
+          <div class="group-title">Женщины</div>
+
+          <!-- Тодоренко -->
+          <div class="case-card">
+            <div class="case-layout">
+              <figure class="img-slot img-slot--portrait">
+                <img src="foto 1.png" class="slot-img" />
+                <figcaption class="slot-caption">Тодоренко</figcaption>
+              </figure>
+              <div class="case-body">
+                <div class="case-header">
+                  <div class="case-name">Регина Тодоренко</div>
+                  <div class="case-badge case-badge--hard">Бессрочная отмена</div>
+                </div>
+                <p class="case-text">Одна фраза про жертв домашнего насилия — и менее чем за сутки крупные рекламодатели наперегонки рвали контракты. Выставленный счёт: публичное покаяние и документалка о насилии. Спустя годы — второй смерч из-за ложки мёда.</p>
+                <div class="case-timeline">
+                  <div class="timeline-item"><span class="tl-dot"></span><span>Фраза в эфире</span></div>
+                  <div class="timeline-item"><span class="tl-dot"></span><span>&lt; 24 часов</span></div>
+                  <div class="timeline-item"><span class="tl-dot"></span><span>Потеря всех контрактов</span></div>
+                  <div class="timeline-item"><span class="tl-dot red"></span><span>Отмена бессрочная</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Водонаева -->
+          <div class="case-card">
+            <div class="case-layout">
+              <figure class="img-slot img-slot--portrait">
+                <img src="foto 2.png" class="slot-img" />
+                <figcaption class="slot-caption">Водонаева</figcaption>
+              </figure>
+              <div class="case-body">
+                <div class="case-header">
+                  <div class="case-name">Алёна Водонаева</div>
+                  <div class="case-badge case-badge--hard">Мгновенный приговор</div>
+                </div>
+                <p class="case-text">Один пост во «ВКонтакте» про демографию и «необразованное быдло». Волны угроз, расторжение договоров с брендами. Оговорки и разъяснения толпу не интересовали — приговор был вынесен мгновенно.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Ивлеева -->
+          <div class="case-card case-card--featured">
+            <div class="case-layout">
+              <figure class="img-slot img-slot--portrait">
+                <img src="foto 3.png" class="slot-img" />
+                <figcaption class="slot-caption">Ивлеева</figcaption>
+              </figure>
+              <div class="case-body">
+                <div class="case-header">
+                  <div class="case-name">Настя Ивлеева</div>
+                  <div class="case-badge case-badge--hard">−400 млн руб.</div>
+                </div>
+                <p class="case-text">«Голая вечеринка» — один из самых масштабных примеров российской отмены. Речь перестала идти о дресс-коде: на кону стояло «моральное право существовать в публичном поле».</p>
+                <div class="stat-block">
+                  <div class="stat">
+                    <div class="stat-num" data-target="400">0</div>
+                    <div class="stat-label">млн руб. потерянного дохода</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lace-divider reveal"></div>
+
+        <!-- Мужские кейсы -->
+        <div class="cases-group reveal">
+          <div class="group-title">А теперь мужчины</div>
+
+          <div class="cases-row">
+            <!-- Слуцкий -->
+            <div class="case-card case-card--male">
+              <figure class="img-slot img-slot--wide">
+                <img src="foto 4.png" class="slot-img" />
+                <figcaption class="slot-caption">Слуцкий</figcaption>
+              </figure>
+              <div class="case-header">
+                <div class="case-name">Леонид Слуцкий</div>
+                <div class="case-badge case-badge--soft">Карьера не пострадала</div>
+              </div>
+              <p class="case-text">Несколько журналисток обвинили депутата в домогательствах. Флешмобы, хэштег. Комиссия Госдумы «не нашла нарушений». Ауру скандала как рукой сняло.</p>
+              <div class="outcome outcome--green">По-прежнему в кресле, в эфирах, в законе</div>
+            </div>
+
+            <!-- Гудков -->
+            <div class="case-card case-card--male">
+              <figure class="img-slot img-slot--wide">
+                <img src="foto 5.png" class="slot-img" />
+                <figcaption class="slot-caption">Гудков</figcaption>
+              </figure>
+              <div class="case-header">
+                <div class="case-name">Александр Гудков</div>
+                <div class="case-badge case-badge--soft">Контракты вернулись</div>
+              </div>
+              <p class="case-text">Обвинения в неподобающем поведении. Обсуждение было громким, но коротким. Извинения — формальные. Контракты ушли в тень на пару месяцев и вернулись в расширенном составе.</p>
+              <div class="outcome outcome--green">Инерция успеха перевесила этические риски</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="comparison-note reveal">
+          <div class="cn-inner">
+            Скандалы у всех — про этику, про личное пространство. Но Слуцкий и Гудков продолжают свою деятельность <strong>как ни в чём не бывало</strong>. Никто не считал их убытки в сотнях миллионов.
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- СЕКЦИЯ 4: ГЕНДЕРНЫЙ РАЗРЫВ -->
+    <section class="section gender-section" id="gender">
+      <div class="section-inner">
+        <div class="section-header reveal">
+          <span class="section-num">04</span>
+          <h2 class="section-title">Её сожгут быстрее</h2>
+          <p class="section-sub">Почему культура отмены работает только на женщин?</p>
+        </div>
+
+        <div class="fire-quote reveal">
+          <div class="fq-deco">
+            <!-- СЛОТ: декоративное фото к цитате -->
+            <figure class="img-slot img-slot--circle">
+              <img src="ChatGPT Image 25 июня 2026 г., 20_01_00.png" class="slot-img" />
+              <figcaption class="slot-caption">Иллюстрация</figcaption>
+            </figure>
+          </div>
+          <blockquote>
+            «Приговор» женщинам выносят быстрее и жёстче. Травля сразу уходит в личное: «посмотрите на её лицо», «нашла бы мужа и сидела тихо». Дегуманизация включается автоматически.
+          </blockquote>
+        </div>
+
+        <div class="trap-diagram reveal">
+          <div class="trap-label">Женщина между двух огней:</div>
+          <div class="traps">
+            <div class="trap trap-left">
+              <div class="trap-icon-text">←</div>
+              <div class="trap-text">Атака за недостаточно феминистичные взгляды</div>
+            </div>
+            <div class="trap-center">
+              <!-- СЛОТ: символическое фото центра -->
+              <figure class="img-slot img-slot--circle">
+                <img src="ChatGPT Image 25 июня 2026 г., 20_03_07.png" class="slot-img" />
+                <figcaption class="slot-caption">Образ</figcaption>
+              </figure>
+              <div class="trap-center-label">Женщина в публичном поле</div>
+            </div>
+            <div class="trap trap-right">
+              <div class="trap-icon-text">→</div>
+              <div class="trap-text">Атака за «разрушение традиционных ценностей»</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- СЛОТ: широкое фото к разделу -->
+        <figure class="img-slot img-slot--wide reveal">
+          <img src="ChatGPT Image 25 июня 2026 г., 20_05_45.png" class="slot-img" />
+          <figcaption class="slot-caption">Фото к разделу «Гендерный разрыв»</figcaption>
+        </figure>
+
+        <div class="diagnosis reveal">
+          <div class="diagnosis-inner">
+            <div class="d-row">
+              <div class="d-col d-col-w">
+                <h3>Женщину</h3>
+                <ul>
+                  <li>Оспаривают за принадлежность к полу</li>
+                  <li>Атакуют сразу в двух направлениях</li>
+                  <li>Переходят на личные оскорбления</li>
+                  <li>Институции не встают на защиту</li>
+                </ul>
+              </div>
+              <div class="d-col d-col-m">
+                <h3>Мужчину</h3>
+                <ul>
+                  <li>Оспаривают за конкретное действие</li>
+                  <li>Карьерная броня толще</li>
+                  <li>Система привыкла их щадить</li>
+                  <li>«Стоимость» для индустрии перевешивает</li>
+                </ul>
+              </div>
+            </div>
+            <div class="diagnosis-footer">Это не оправдание. Это диагноз.</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- СЕКЦИЯ 5: ПРИГОВОР -->
+    <section class="section verdict-section" id="verdict">
+      <div class="section-inner">
+        <div class="section-header reveal">
+          <span class="section-num">05</span>
+          <h2 class="section-title">Критика или линчевание?</h2>
+        </div>
+
+        <div class="verdict-split reveal">
+          <div class="vs-card vs-card--good">
+            <div class="vs-title">Критика</div>
+            <ul>
+              <li>Факты, выложенные на стол</li>
+              <li>Пространство для диалога</li>
+              <li>Цель — изменить поведение</li>
+              <li>Готовность принять ответный аргумент</li>
+            </ul>
+          </div>
+          <div class="vs-separator">
+            <div class="vs-line"></div>
+            <div class="vs-vs">или</div>
+            <div class="vs-line"></div>
+          </div>
+          <div class="vs-card vs-card--bad">
+            <div class="vs-title">Травля</div>
+            <ul>
+              <li>Правда — скучная помеха для зрелища</li>
+              <li>Нужен зрелищный финал: бан, покаяние</li>
+              <li>«Так ему и надо» вместо анализа</li>
+              <li>Алгоритмы монетизируют ваш гнев</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- СЛОТ: широкое фото к финалу -->
+        <figure class="img-slot img-slot--wide reveal">
+          <img src="DRng1.jpg" class="slot-img" />
+          <figcaption class="slot-caption">Фото к финальному разделу</figcaption>
+        </figure>
+
+        <div class="after-cancel reveal">
+          <h3>Есть ли жизнь после отмены?</h3>
+          <p>Иногда — да. Но дорога узкая и неровная. В России «отмена» практически никогда не бывает тотальной: скорее режим <strong>«вечного испытательного срока»</strong>. Цифровой шрам не затянется уже никогда.</p>
+        </div>
+
+        <div class="final-quote reveal">
+          <div class="fq-seal">✦</div>
+          <blockquote>
+            Пока мы не научимся отделять ошибку от преступления, а гнев — от справедливости, каждый из нас может оказаться следующим.
+          </blockquote>
+          <div class="fq-sub">Вопрос не в том, отменят ли вас завтра. Вопрос в том, останемся ли мы людьми, когда толпа уже приготовила факелы.</div>
+        </div>
+
+        <div class="footer-lace reveal"></div>
+        <div class="site-footer reveal">
+          <p>Материал подготовлен в рамках учебной практики · ДВФУ · 2026</p>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
